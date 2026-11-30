@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1E1B4B"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A5B4FC"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="52" fill="url(#bg)"/>
+  <path d="M120 34 L186 58 V114 C186 156 157 188 120 206 C83 188 54 156 54 114 V58 Z"
+        fill="none" stroke="url(#accent)" stroke-width="8" stroke-linejoin="round"/>
+  <g fill="none" stroke="#22D3EE" stroke-width="5" stroke-linecap="round">
+    <path d="M88 86 V74 H100"/>
+    <path d="M140 74 H152 V86"/>
+    <path d="M152 124 V136 H140"/>
+    <path d="M100 136 H88 V124"/>
+  </g>
+  <circle cx="120" cy="100" r="18" fill="none" stroke="#E0E7FF" stroke-width="6"/>
+  <path d="M92 168 C96 150 106 142 120 142 C134 142 144 150 148 168"
+        fill="none" stroke="#E0E7FF" stroke-width="6" stroke-linecap="round"/>
+  <line x1="80" y1="105" x2="160" y2="105" stroke="#22D3EE" stroke-width="3" stroke-linecap="round" opacity="0.85"/>
+</svg>
